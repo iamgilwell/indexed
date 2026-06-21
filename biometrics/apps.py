@@ -1,0 +1,10 @@
+from django.apps import AppConfig
+
+
+class BiometricsConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "biometrics"
+    verbose_name = "Biometrics"
+
+    def ready(self) -> None:
+        from biometrics import signals  # noqa: F401

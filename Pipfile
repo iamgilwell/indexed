@@ -1,0 +1,27 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+psycopg = {extras = ["binary"], version = "*"}
+djangorestframework = "*"
+django-filter = "*"
+pgvector = "*"
+pillow = "*"
+celery = "*"
+redis = "*"
+django-redis = "*"
+python-decouple = "*"
+django-storages = "*"
+
+[dev-packages]
+pytest = "*"
+pytest-django = "*"
+ruff = "*"
+mypy = "*"
+django-stubs = "*"
+
+[requires]
+python_version = "3.12"
